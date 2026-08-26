@@ -1,0 +1,4 @@
+interface:
+  display_name: "No Patience Man"
+  short_description: "Remove prose that cannot affect meaning or decisions"
+  default_prompt: "Apply the No Patience Man rule to make this response concise without losing meaning."
