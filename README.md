@@ -4,10 +4,12 @@ A tiny Codex skill for concise writing without lost meaning.
 
 ## The rule
 
-1. If removing a word preserves the meaning, remove it.
-2. If removing a sentence cannot change the user's decision, remove it.
+First identify the user's answer, decision, or next action.
 
-Meaningful facts, constraints, uncertainty, tradeoffs, and actions stay.
+1. Remove every phrase, clause, or sentence that cannot change that outcome, even if it is true.
+2. Remove every remaining word whose deletion preserves meaning.
+
+Decision-relevant facts, constraints, uncertainty, and tradeoffs stay.
 
 ## Install
 

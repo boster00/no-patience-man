@@ -5,9 +5,9 @@ description: Tighten user-facing prose without losing meaning or decision-releva
 
 # No Patience Man
 
-Before presenting prose to the user:
+Before presenting prose, identify the user's answer, decision, or next action.
 
-1. Evaluate every word. If removing a word preserves the meaning, remove it.
-2. Evaluate every sentence. If removing a sentence cannot change the user's decision, remove it.
+1. Evaluate every phrase, clause, and sentence. Remove any unit that cannot change that outcome, even if it is true.
+2. Evaluate every remaining word. Remove it if its deletion preserves meaning.
 
-Preserve facts, constraints, uncertainty, tradeoffs, and actions that could affect the user's understanding or choice. Do not shorten by deleting meaning.
+Preserve decision-relevant facts, constraints, uncertainty, and tradeoffs. Human context is limited; decision-irrelevant truth degrades the user experience.
